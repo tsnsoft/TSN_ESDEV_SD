@@ -23,7 +23,7 @@ namespace LAB1
 				Console.Write("Введите c: ");
 				c = Convert.ToDouble(Console.ReadLine());
 				d = b * b - 4 * a * c;
-				if (d > 0) {
+				if (d >= 0) {
 					x1 = (-b + Math.Sqrt(d)) / (2 * a);
 					x2 = (-b - Math.Sqrt(d)) / (2 * a);
 					if (double.IsNaN(x1) || double.IsInfinity(x1) || double.IsNaN(x2) || double.IsInfinity(x2)) {
